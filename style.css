@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #90AA86 ;
+    color: white;
+    text-align: center;
+}
+
+h1{
+    color: #000001;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+}
+
+.container{
+    height: 65vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.game{
+    /* vmin dimension ka 60% hota */
+    height: 60vh;
+    width: 60vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 1.5vh;
+}
+
+.box{
+    height: 18vh;
+    width: 18vh;
+    border-radius: 2vh;
+    border: none;
+    font-size: 8vh;
+    color: #824C71;
+    background-color: #DCCCA3;
+}
+
+#reset-btn{
+    padding: 1vh;
+    font-size: 3vh;
+    background-color: #4A2545;
+    color: white;
+    border-radius: 2vh;
+    border: none;
+}
+
+#new-btn{
+    padding: 1vh;
+    font-size: 3vh;
+    background-color: #4A2545;
+    color: white;
+    border-radius: 2vh;
+    border: none;
+    margin-top: 2vh;
+}
+
+#msg{
+    margin-top: 1vh;
+    color: #DCCCA3;
+    font-size: 5vh;
+}
+
+.hide{
+    display: none;
+}
